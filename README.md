@@ -1,4 +1,4 @@
-# Natureland QA Automation Assessment
+# Natureland QA Automation
 **Candidate:** Nagaratna  
 **Email:** nagaratna012@gmail.com  
 **Date:** June 2026
